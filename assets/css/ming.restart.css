@@ -1,4 +1,4 @@
-/*! Ming-CSS v0.1.4 (restart) | Copyright (c) 2026 Phil Brown | MIT license (https://github.com/pmbrown/ming-css/blob/main/LICENSE) */
+/*! Ming-CSS v0.1.5 (restart) | Copyright (c) 2026-2027 Phil Brown | MIT license (https://github.com/pmbrown/ming-css/blob/main/LICENSE) */
 :where(html) {
   --text: light-dark(#000, #fff);
   --background: light-dark(#f1f2f4, #1f2428);
@@ -21,13 +21,12 @@
 :where(html) {
   color-scheme: light dark;
   color: var(--text, CanvasText);
-  font-size: var(--html-fs, clamp(100%, 40% + 0.666vw, 140%));
-  font-family: var(--font, system-ui, -apple-system, sans-serif);
   background-color: var(--background, Canvas);
   block-size: 100%;
 }
 
 :where(body) {
+  font-family: var(--font, -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Noto Sans", "Liberation Sans", sans-serif);
   font-size: var(--body-fs, 1rem);
   line-height: var(--body-lh, 1.5);
 }
